@@ -39,8 +39,8 @@ Check the markings printed on the propeller blades to determine which generation
 
 Legacy 21" (2170) propellers are discontinued. Only the high-efficiency 22" (2270) propellers are currently available, and each kit includes the mounting hardware specific to your motor type:
 
-* F45 motors (Legacy Astro): Order Astro Legacy Spare Props (2270).
-* 7010 motors (Astro Max): Order Astro Max Spare Props (2270).
+* F45 motors (Legacy Astro): [Order Astro Legacy Spare Props (2270)](https://store.freeflysystems.com/products/astro-legacy-spare-propeller-set-2270-high-efficiency)
+* 7010 motors (Astro Max): [Order Astro Max Spare Props (2270)](https://store.freeflysystems.com/products/astro-max-spare-propeller-set-high-efficiency)
 
 {% hint style="danger" %}
 Never mix 2170 and 2270 propellers on the same aircraft.
