@@ -7,61 +7,72 @@ Ensure rotation direction is correct. Always replace propellers with a set inten
 {% endhint %}
 
 {% hint style="info" %}
-Always replace both propeller blades as a set. They are a matched and balanced pair, with matching serial numbers. This is to reduce vibration.
+Do not replace the blades of the propeller and always replace the full assembly. They are a matched and balanced pair, with matching serial numbers to reduce vibration.
 {% endhint %}
 
-#### Astro vs Astro Max Motors
+## Identifying Your Motors and Propellers
 
-Before you consider replacing props, it is important to identify the which Astro motors you have.
+### Astro vs. Astro Max Motors
 
-The **Astro** is equipped with Freefly _F45_ motors, where the **Astro Max** has a newer Freefly _7010_ motor.
+Before ordering replacement propellers, check which motors are installed on your aircraft. The Astro Max uses newer motors that deliver more thrust and feature a different propeller mounting pattern.
 
-In addition to providing more thrust than the prior generation motor, the Astro Max 7010 motors have a different mounting pattern for props than the F45 motor. Reference the image below to identify which one you have.
+<table><thead><tr><th width="200">Aircraft</th><th width="200">Motor Model</th><th>Required Propeller Kit</th></tr></thead><tbody><tr><td>Astro Max</td><td>Freefly 7010</td><td><a href="https://store.freeflysystems.com/products/astro-max-spare-propeller-set-high-efficiency">Astro Max Spare Props (2270)</a></td></tr><tr><td>Astro (Legacy)</td><td>Freefly F45</td><td><a href="https://store.freeflysystems.com/products/astro-legacy-spare-propeller-set-2270-high-efficiency">Astro Legacy Spare Props (2270)</a></td></tr></tbody></table>
 
 <figure><img src="../../../.gitbook/assets/Screenshot 2026-06-18 at 5.00.00 PM.png" alt=""><figcaption></figcaption></figure>
 
-#### Identifying your current props
+{% hint style="danger" %}
+2170 propellers have been discontinued. Do not mix and match propellers. If you need to replace propellers on an aircraft with 2170 propellers, all propellers will need to be replaced
+{% endhint %}
 
-Legacy props are 21" long and marked with "2170".
+### Identifying Your Current Props
 
-High efficiency props are 22" long, and marked with "2270".
+Check the markings printed on the propeller blades to determine which generation you have:
 
-Example of a 2270 CCW prop:\
-![](<../../../.gitbook/assets/image (188).png>)
+* Legacy props (21"): Marked with 2170
+* High-efficiency props (22"): Marked with 2270
 
-#### **Which props do I need?**
+<figure><img src="../../../.gitbook/assets/image (54).png" alt="2270 Propeller markings"><figcaption><p>2270 Propeller markings</p></figcaption></figure>
 
-* Since we no longer sell the 21" (2170) props, we only carry the high-efficiency 22" (2270) props.
-* Depending on the motor you have, the 22" props will come with the appropriate mounting hardware.
-  * If you have the Astro with F45 motors, you have the legacy Astro and will need to get the [Astro Legacy Spare Props](https://store.freeflysystems.com/collections/astro/products/astro-legacy-spare-propeller-set-2270-high-efficiency) (2270)
-  * If you have the Astro with 7010 motors, you have Astro Max, and will need to get the [Astro Max Spare Props](https://store.freeflysystems.com/collections/astro/products/astro-max-spare-propeller-set-high-efficiency) (2270)<br>
+### Ordering Replacement Propellers
 
-#### How many props do I need?
+#### Which Props Do I Need?
 
-1. If you want to upgrade your legacy Astro (F45 motors) to maximize flight time, you'll need to purchase two sets of the 2270 props. We recommend a third set to have a spare set in your kit.
-2. If you just need a replacement prop (CW or CCW) and have 21" props on your Astro marked with "2170" on the blade, you'll need to purchase two sets of the 2270 props so you can replace the props on all four motors.
-3. If your Astro already has 22" props marked with "2270" on the blade, just purchase what you feel comfortable having for spares. Most people have one set (one each CW & CCW) in their kit.
+Legacy 21" (2170) propellers are discontinued. Only the high-efficiency 22" (2270) propellers are currently available, and each kit includes the mounting hardware specific to your motor type:
 
-#### Steps to replace props on legacy Astro (F45 motors)
+* F45 motors (Legacy Astro): Order Astro Legacy Spare Props (2270).
+* 7010 motors (Astro Max): Order Astro Max Spare Props (2270).
 
-1. Remove fasteners between the prop hub and the motors: (x4) M3x10 bolts.
-2. Remove the old propeller assembly.
-3. Fit the new propeller assembly.
-4. Apply Loctite 243 or equivalent to all screws before installing. torque to 1.5 Newton meters.
-5. Reinstall (x4) M3x8 bolts.
+{% hint style="danger" %}
+Never mix 2170 and 2270 propellers on the same aircraft.
+{% endhint %}
+
+#### How Many Sets Do I Need?
+
+* Upgrading from or replacing 2170 props: Order at least two sets of 2270 props so you can replace the blades on all four motors. We recommend adding a third set to keep as field spares.
+* Already flying 2270 props: Order as many spares as you prefer. Most operators keep one spare set (one CW and one CCW) in their kit.
+
+## Replacing Propellers
+
+Each propeller is labeled with its rotation direction: CW (clockwise) or CCW (counter-clockwise) at the base of the propeller.&#x20;
 
 <figure><img src="https://files.gitbook.com/v0/b/gitbook-legacy-files/o/assets%2F-LaNHxABbg20hfA0zTDQ%2F-MkdRNFJ4TGv24YhdSov%2F-MkdRsGapfJQVtB3A_AP%2FScreen%20Shot%202021-09-27%20at%203.42.34%20PM.png?alt=media&#x26;token=7237d1a8-d1b5-465c-ac06-25bf0994b76e" alt="" width="375"><figcaption><p>Propellers are labelled with their orientation, Clockwise (CW) or Counter-clockwise (CCW).</p></figcaption></figure>
 
-The correct direction of the propellers is shown below. Please note the arrow indicating the front of the Astro, which is easily identified by the cylindrical antenna.
+Use the diagram below to confirm the correct placement for each arm—the arrow marks the front of the Astro, identifiable by the cylindrical antenna.
 
-![](<../../../.gitbook/assets/image (131).png>)
+![Astro propeller directions](<../../../.gitbook/assets/image (131).png>)
 
-### Prop Tension
+1. Remove the four bolts securing the prop hub to the motor.
+2. Lift off the old propeller assembly.
+3. Position the new propeller assembly on the motor and confirm its rotation direction (CW or CCW) matches the motor arm.
+4. Apply Loctite 243 (or equivalent medium-strength threadlocker) to all mounting bolts.
+5. Install the four included bolts and torque to 1.5 Nm. The bolt size will depend on the motor and propeller listed below. The correct screws will be included with the propeller kit purchased
+   1. Max 7010 motors with 2270 prop: M3 x 10
+   2. Legacy F45 motors with 2270 prop: M3 x 8
+   3. Legacy F45 motors with 2170 prop: M3 x 10
 
-2270 Props:
+### Checking Prop Tension
 
-2270 prop hub has wave springs to automatically set ideal prop tension. Prop bolts do not directly set blade tension and should be torqued to 2nm
+The propellers have screws attaching the blades to the hub of the prop that will have different tensions depending on the propeller model
 
-Legacy Props:
-
-Each blade of the propeller assembly should move freely with a small amount of resistance. It should not be difficult to fold the prop manually, and the force of gravity should be enough to pivot the blade at the bolt if the aircraft is rotated.
+* 2270 Props: The prop hub uses internal wave springs to automatically maintain ideal blade tension. The blade bolts do not control folding tension—torque them to 2 Nm.
+* Legacy (2170) Props: Each blade should pivot smoothly with light resistance. You should be able to fold the blades easily by hand, and tilting the aircraft should let gravity swing the blades freely at the pivot bolt.
