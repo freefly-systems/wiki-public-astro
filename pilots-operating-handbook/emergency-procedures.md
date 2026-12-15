@@ -12,31 +12,31 @@ Emergency situations are dynamic events, that will not often conform perfectly t
 
 The likelihood of an emergency can be reduced substantially through [proper aircraft maintenance](/broken/pages/-MfEfk7y0P474WN5vrmM), the use of [checklists for normal procedures](/broken/pages/-MfEfCAXYq5xABmbFcTc#checklists), and careful pre-flight planning. The likelihood of a safe flight often depends on the diligence of the pilot, both before taking off and during operation.
 
-In general, if an emergency occurs, three basic actions can be applied to most situations:
+In general, if an emergency occurs, three basic actions can be applied to most situations:
 
 1. Maintain aircraft control — Small emergencies can quickly escalate if the pilot is distracted attempting to troubleshoot the problem. Always maintain visual contact with the aircraft during an emergency to reduce the likelihood of losing orientation.
 2. Analyze the situation — Once the aircraft is stabilized, assess the cause of the emergency.
-3. Take appropriate action — In many cases, the appropriate action will be to land the aircraft as soon as possible. Aircraft can be replaced.&#x20;
+3. Take appropriate action — In many cases, the appropriate action will be to land the aircraft as soon as possible. Aircraft can be replaced.
 
 ### Return Mode
 
 Do not be over-reliant on [Return Mode](operation.md#return) in emergency situations. The cause of the emergency may degrade performance or disable Return Mode. For example, loss of GPS disables Return Mode.
 
 {% hint style="warning" %}
-Depending on what Astro firmware version you're on, you may or may not be able to move sticks to interrupt Return Mode&#x20;
+Depending on what Astro firmware version you're on, you may or may not be able to move sticks to interrupt Return Mode
 
-Before Astro version 1.4.6, moving the flight sticks on the controller will interrupt Return and Mission mode.&#x20;
+Before Astro version 1.4.6, moving the flight sticks on the controller will interrupt Return and Mission mode.
 
-For Astro version 1.4.6-1.5.18, moving the flight sticks will not interrupt these modes.&#x20;
+For Astro version 1.4.6-1.5.18, moving the flight sticks will not interrupt these modes.
 
 In 1.6.14 and later this setting was re-introduced as an opt-in setting that's disabled by default, and by default stick movements will not interrupt Return Mode
 
-This change was made as a response to feedback that accidental stick movements were interrupting these flight modes erroneously. To change this behavior, you can toggle [Advanced Mode](https://freefly.gitbook.io/astro-public/astro/pilots-operating-handbook/software/auterion-mission-control/amc-vehicle-setup/advanced-vehicle-setup#activating-advanced-mode) and change the COM\_RC\_OVERRIDE parameter to 1 in Vehicle Setup.
+This change was made as a response to feedback that accidental stick movements were interrupting these flight modes erroneously. To change this behavior, you can toggle [Advanced Mode](https://app.gitbook.com/s/WXREyAKYAeQJ4gfg2SPg/software/auterion-mission-control/amc-vehicle-setup/advanced-vehicle-setup#activating-advanced-mode) and change the COM\_RC\_OVERRIDE parameter to 1 in Vehicle Setup.
 {% endhint %}
 
 ## Emergency Procedure Checklists
 
-The [Astro checklists](https://freefly.gitbook.io/astro-public/products/astro/pilots-operating-handbook/flight#checklists) contain concise instructions to follow to mitigate risk in the event of an in-flight emergency. Some of these situations are discussed in more detail below.
+The [Astro checklists](/broken/pages/-MfEfCAXYq5xABmbFcTc#checklists) contain concise instructions to follow to mitigate risk in the event of an in-flight emergency. Some of these situations are discussed in more detail below.
 
 {% tabs %}
 {% tab title="Orientation Loss" %}
@@ -54,7 +54,7 @@ Resume flying or land as necessary.
 {% tab title="Unexpected Behavior" %}
 ### Unexpected Aircraft Behavior
 
-If Astro behaves unexpectedly, do the following: neutralize inputs, activate Position Mode, and observe the aircraft. If it is still flying in an uncommanded manner in Position or Altitude Mode, switch to Manual Mode.&#x20;
+If Astro behaves unexpectedly, do the following: neutralize inputs, activate Position Mode, and observe the aircraft. If it is still flying in an uncommanded manner in Position or Altitude Mode, switch to Manual Mode.
 
 In some cases, unexpected behavior is due to degraded GPS signal or erroneous sensor readings (e.g. compass error). In such cases, Return Mode may not behave reliably. Manual Mode does not rely on these sensors.
 
@@ -105,7 +105,7 @@ If the signal is lost, check the pilot's handset power and [antenna orientation]
 If the signal is recovered, the pilot will be able to take control via moving the sticks or pressing a flight mode button.
 
 {% hint style="info" %}
-RC Loss of Signal (LOS) is differentiated from Data Link Loss. LOS refers to the stream of SBUS data containing the pilot's inputs. Data Link refers to the stream of MavLINK messages. Astro routes both data streams through a single radio system. Please note that the AMC app needs to be in the foreground on the pilot handset during operation; Data Link will fail after 30 seconds and trigger a failsafe if the AMC app is closed or running in the background.&#x20;
+RC Loss of Signal (LOS) is differentiated from Data Link Loss. LOS refers to the stream of SBUS data containing the pilot's inputs. Data Link refers to the stream of MavLINK messages. Astro routes both data streams through a single radio system. Please note that the AMC app needs to be in the foreground on the pilot handset during operation; Data Link will fail after 30 seconds and trigger a failsafe if the AMC app is closed or running in the background.
 {% endhint %}
 {% endtab %}
 
@@ -174,9 +174,9 @@ When activated by a low battery failsafe, Return and Land Mode cannot be overrid
 {% endtab %}
 {% endtabs %}
 
-## Error and Warning Indication&#x20;
+## Error and Warning Indication
 
-The aircraft communicates the presence of errors and warnings primarily through Auterion Mission Control (AMC) [status indicators](https://docs.auterion.com/auterion-mission-control/fly/fly-view-ui-overview#vehicle-status-indicators-top-bar) on the pilot handset or PC. Many messages are accompanied by an audible message (e.g. "Return Flight Mode"). Additionally, Astro boom LEDs will flash when the battery level is low.&#x20;
+The aircraft communicates the presence of errors and warnings primarily through Auterion Mission Control (AMC) [status indicators](https://docs.auterion.com/auterion-mission-control/fly/fly-view-ui-overview#vehicle-status-indicators-top-bar) on the pilot handset or PC. Many messages are accompanied by an audible message (e.g. "Return Flight Mode"). Additionally, Astro boom LEDs will flash when the battery level is low.
 
 Status messages, including errors and warnings, are stored in Flight Logs. After any emergency, review the log to determine the source of the problem.
 

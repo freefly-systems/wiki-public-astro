@@ -179,7 +179,7 @@ When activated by a low battery failsafe, Return and Landing Mode cannot be over
 {% tab title="Mission" %}
 Mission Mode allows Astro to execute a predefined autonomous waypoint mission that has been uploaded to the flight controller via AMC. For more information on all the different options and abilities built into the Mission Mode, see the AMC docs, sections such as:
 
-* [Planning a mission](https://freefly.gitbook.io/astro-public/astro/pilots-operating-handbook/software/auterion-mission-control/amc-plan#example-mission)
+* [Planning a mission](https://app.gitbook.com/s/WXREyAKYAeQJ4gfg2SPg/software/auterion-mission-control/amc-plan#example-mission)
 * [Flying a mission](https://docs.auterion.com/auterion-mission-control/fly/flying-a-mission)
 * [Remove a mission from the aircraft](https://docs.auterion.com/auterion-mission-control/plan/plan-ui-overview#file-sync-tools)
 
@@ -202,7 +202,7 @@ For Astro version 1.4.6-1.5.18, moving the flight sticks will not interrupt thes
 
 In 1.6.14 and later this setting was re-introduced as an op-in setting that's disabled by default, and by default stick movements will not interrupt Return Mode
 
-To change this behavior, you can toggle [Advanced Mode](https://freefly.gitbook.io/astro-public/astro/pilots-operating-handbook/software/auterion-mission-control/amc-vehicle-setup/advanced-vehicle-setup#activating-advanced-mode) and change the COM\_RC\_OVERRIDE parameter to 1 in Vehicle Setup.
+To change this behavior, you can toggle [Advanced Mode](https://app.gitbook.com/s/WXREyAKYAeQJ4gfg2SPg/software/auterion-mission-control/amc-vehicle-setup/advanced-vehicle-setup#activating-advanced-mode) and change the COM\_RC\_OVERRIDE parameter to 1 in Vehicle Setup.
 
 These changes were made as a response to feedback that accidental stick movements were interrupting these flight modes erroneously along with a userbase that wanted this behavior back.
 {% endhint %}

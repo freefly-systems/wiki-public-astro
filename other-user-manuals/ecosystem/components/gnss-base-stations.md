@@ -19,7 +19,7 @@ Instructions for RTK and NTRIP with the Pilot Pro and Astro or Alta X can be fou
 {% endtab %}
 
 {% tab title="Herelink Controller" %}
-<table data-search="false"><thead><tr><th>Setup and Survey-in</th></tr></thead><tbody><tr><td>Mount RTK unit on tripod </td></tr><tr><td>Connect RTK unit to PC via USB cable </td></tr><tr><td>Open AMC on PC (<a href="https://suite.auterion.com/downloads">download here</a>)</td></tr><tr><td><a href="pilot-handsets/#wifi">Connect Herelink to PC </a>via the Herelink's wifi hotspot</td></tr><tr><td>If there is no telemetry in AMC even after connecting to the hotspot, change <a href="https://freefly.gitbook.io/astro-public/astro/ecosystem/components/pilot-handsets#udp-link">UDP settings</a>.</td></tr><tr><td>Power on aircraft and keep aircraft stationary </td></tr><tr><td>Verify that RTK icon appears in top right of AMC PC, near GPS icon </td></tr><tr><td>Wait for the RTK icon to turn white when survey-in is complete (~180 seconds) (Click the icon to see detailed status)</td></tr><tr><td>Alternative: go to AMC settings and enter the coordinates of the antenna for even higher accuracy if known.</td></tr><tr><td>Fly!</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th>Setup and Survey-in</th></tr></thead><tbody><tr><td>Mount RTK unit on tripod</td></tr><tr><td>Connect RTK unit to PC via USB cable</td></tr><tr><td>Open AMC on PC (<a href="https://suite.auterion.com/downloads">download here</a>)</td></tr><tr><td><a href="pilot-handsets/#wifi">Connect Herelink to PC </a>via the Herelink's wifi hotspot</td></tr><tr><td>If there is no telemetry in AMC even after connecting to the hotspot, change <a href="https://freefly.gitbook.io/astro-public/astro/ecosystem/components/pilot-handsets#udp-link">UDP settings</a>.</td></tr><tr><td>Power on aircraft and keep aircraft stationary</td></tr><tr><td>Verify that RTK icon appears in top right of AMC PC, near GPS icon</td></tr><tr><td>Wait for the RTK icon to turn white when survey-in is complete (~180 seconds) (Click the icon to see detailed status)</td></tr><tr><td>Alternative: go to AMC settings and enter the coordinates of the antenna for even higher accuracy if known.</td></tr><tr><td>Fly!</td></tr></tbody></table>
 
 {% hint style="info" %}
 If the RTK ground unit is moved, repeat the survey-in.
@@ -34,18 +34,14 @@ It is not necessary to repeat survey-in after aircraft battery changes.
 Adjust accuracy and other settings in [Auterion Mission Control (AMC) RTK settings](https://docs.auterion.com/auterion-mission-control/application-settings/general#rtk_gps).
 
 ![](<../../../.gitbook/assets/image (47).png>)
-
-
 {% endtab %}
 {% endtabs %}
-
-
 
 ## PPK
 
 Generally, PPK can be performed with RINEX output from any GNSS base station that records at minimum L1 and L2 GPS observations (see [Section 1.3 of the u-blox ZED-F9P datasheet](https://www.u-blox.com/sites/default/files/ZED-F9P-04B_DataSheet_UBX-21044850.pdf)). However, photo geotag accuracy after PPK corrections is limited to the accuracy to which the base's position is known. Therefore, it may be worth purchasing a base with additional capabilities (e.g. SIM for CORS RTK, receives more channels, advanced multipath processing, etc) when you cannot put the base on a pre-surveyed GCP.
 
-For the base stations listed below, the settings and procedures provided will ensure output is compatible with the [Precise Flight PPK app](https://drive.google.com/drive/u/0/folders/1bcvgCzFnzO0Dqj8YVsG2SraBlUlJ-vdJ). The PPK workflow can be found[ **here**](https://freefly.gitbook.io/astro-public/other-user-manuals/payloads/a7r4-mapping-payload/operating-handbook/output-and-software/ppk-software)**.**
+For the base stations listed below, the settings and procedures provided will ensure output is compatible with the [Precise Flight PPK app](https://drive.google.com/drive/u/0/folders/1bcvgCzFnzO0Dqj8YVsG2SraBlUlJ-vdJ). The PPK workflow can be found[ **here**](https://app.gitbook.com/s/WXREyAKYAeQJ4gfg2SPg/workflows/photogrammetry-mapping/ppk-software)**.**
 
 ### Emlid Reach RS2
 
@@ -57,7 +53,7 @@ Configures output to be compatible with Astro.
 
 * Follow [Emlid's quickstart procedure](https://docs.emlid.com/reachrs2/quickstart/first-setup).
 * Install SIM card (optional).
-* Open ReachView 3 app (iOS or Android). Connect to RS2.  via wifi and open the Reach Panel (192.168.42.1)
+* Open ReachView 3 app (iOS or Android). Connect to RS2. via wifi and open the Reach Panel (192.168.42.1)
 * Logging > Raw Data > Settings:
   * RINEX 3.03
   * Satellite systems: check all
@@ -69,15 +65,15 @@ Configures output to be compatible with Astro.
   * Automatically start recording when receiver is turned on: Optional. We use this.
 * Logging > Base Correction > Settings:
   * Automatically start recording when receiver is turned on: Optional. We use this.
-* Correction input (optional, requires network connection via wifi or cellular). This is not necessary for high accuracy results, but a live correction feed will allow another avenue of finding the GPS's position to high accuracy. With network corrections, the GPS absolute accuracy should increase to cm level.&#x20;
-  * Enter credentials.&#x20;
+* Correction input (optional, requires network connection via wifi or cellular). This is not necessary for high accuracy results, but a live correction feed will allow another avenue of finding the GPS's position to high accuracy. With network corrections, the GPS absolute accuracy should increase to cm level.
+  * Enter credentials.
 
-#### Setup&#x20;
+#### Setup
 
 Perform this procedure before flying Astro.
 
 * Install Reach R2S on pole.
-  * Optional: Position pole over GCP&#x20;
+  * Optional: Position pole over GCP
 * Power on RS2. Make sure booting is complete ([LED status](https://docs.emlid.com/reachrs2/led-status)) takes about a minute. It will begin logging automatically.
 
 #### RINEX Download
@@ -93,22 +89,20 @@ It's not necessary to download a RINEX file after every Astro flight. We typical
 
 ### Trimble R2,10,12
 
-Follow manual to enable recording either on boot or on demand. To download the data, stop recording, then go to the data store and select the correct file. Pick the option to convert and download and choose observables and ephermis, and RINEX 3.03 or 3.04 format.&#x20;
+Follow manual to enable recording either on boot or on demand. To download the data, stop recording, then go to the data store and select the correct file. Pick the option to convert and download and choose observables and ephermis, and RINEX 3.03 or 3.04 format.
 
 (More details coming soon)
 
-**Known Issue:** When you click Convert & Download, the Trimble crashes. You can only download without converting for now. Jeremy thinks it might be because of low storage space and resetting might help.&#x20;
+**Known Issue:** When you click Convert & Download, the Trimble crashes. You can only download without converting for now. Freeing up storage space on the receiver or resetting it may help.
 
 ### Tersus Oscar
 
 Use the NUWA app and connect to the Tersus Oscar. Go to SURVEY tab, and select static survey. Enter the duration to be max (1440 minx), interval 1hz, RINEX format 3.04, select mount type, and enter the antenna height on the given mount. Select start, and make sure the timer starts counting.
 
-When done, reconnect with the NUWA app and go back to static survey, and then stop the recording. Use a USB-mini cable and plug into the bottom of the unit. Download the rinex files from the RECORD virtual USB drive that appears.&#x20;
-
-
+When done, reconnect with the NUWA app and go back to static survey, and then stop the recording. Use a USB-mini cable and plug into the bottom of the unit. Download the rinex files from the RECORD virtual USB drive that appears.
 
 ## Internal GPS
 
-Astro uses the uBlox F9P as its internal GPS unit.&#x20;
+Astro uses the uBlox F9P as its internal GPS unit.
 
 [Datasheet](https://content.u-blox.com/sites/default/files/ZED-F9P-04B_DataSheet_UBX-21044850.pdf)

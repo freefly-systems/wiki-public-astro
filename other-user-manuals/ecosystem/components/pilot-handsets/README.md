@@ -50,7 +50,7 @@ While flying, we power Herelink with SL-8 batteries. Herelink consumes approxima
 
 #### Internet
 
-Herelink can access the internet by connecting to wifi networks. Doing so allows you to [download satellite maps for offline use](https://freefly.gitbook.io/freefly-public/products/astro/ecosystem/astro-mapping-payload#download-maps-for-offline-use).
+Herelink can access the internet by connecting to wifi networks. Doing so allows you to [download satellite maps for offline use](https://app.gitbook.com/s/WXREyAKYAeQJ4gfg2SPg/software/auterion-mission-control/amc-plan/offline-maps).
 
 To connect Herelink to Wifi:
 

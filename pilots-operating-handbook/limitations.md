@@ -6,17 +6,13 @@ icon: lightbulb
 
 It is possible to operate Astro close to the limits of performance by maintaining awareness of the performance envelope, how the aircraft behaves if the limits are exceeded, and best practices for operating in harsh environments.
 
-This page reflects the limitations of the most current version. As the Astro platform matures, limitations are likely to change. For major changes that may affect these limitations, check the [release notes](https://freefly.gitbook.io/astro-public/products/astro/maintenance-manual/software-release-notes).
-
-
+This page reflects the limitations of the most current version. As the Astro platform matures, limitations are likely to change. For major changes that may affect these limitations, check the [release notes](../maintenance/software-release-notes/).
 
 ***
 
 ## Troubleshooting
 
-Visit our [Troubleshooting Spreadsheet](https://docs.google.com/spreadsheets/d/1DXkk0BmRx9qLbjpBt2KgKYFOQhEGUTcyyQB6rOmb4ac/edit#gid=528435697) to look into additional solutions if you aren't finding what you're looking for on the wiki.&#x20;
-
-
+Visit our [Troubleshooting Spreadsheet](https://docs.google.com/spreadsheets/d/1DXkk0BmRx9qLbjpBt2KgKYFOQhEGUTcyyQB6rOmb4ac/edit#gid=528435697) to look into additional solutions if you aren't finding what you're looking for on the wiki.
 
 ***
 
@@ -26,8 +22,6 @@ For all flight modes except Manual, at altitudes below 2 meters, the tilt angle 
 
 The purpose is to prevent tip-overs while landing but has the side effect of reducing speed if flying below the takeoff point (e.g. surveying from a high vantage point). We are working to correct this behavior.
 
-
-
 ***
 
 ## Continuous Operation
@@ -35,7 +29,7 @@ The purpose is to prevent tip-overs while landing but has the side effect of red
 With eight (8) SL8 batteries, six (6) SL8 chargers, and access to power at your flight location, you can keep Astro in continuous operation. Two batteries fly the aircraft while the remaining six charge, so a freshly charged set is always ready when you land. Swap the packs, take off again, and put the depleted set back on the chargers.
 
 {% hint style="warning" %}
-In hot conditions, you will likely need an additional two batteries, as it may take some time to cool the recently flown batteries to an acceptable charging temperature (below 50°C).&#x20;
+In hot conditions, you will likely need an additional two batteries, as it may take some time to cool the recently flown batteries to an acceptable charging temperature (below 50°C).
 {% endhint %}
 
 For more information on batteries, click the page link below.
@@ -64,14 +58,14 @@ This is one of the simplest to miss and impact the range of the flight
 
 Both the Doodle and Herelink radio modules on Pilot Pro use two blade antennas that are omni directional. It is important to follow these basic guidelines:
 
-* Antennas should both point in the same direction.&#x20;
+* Antennas should both point in the same direction.
 * Antennas should point towards ground for best signal quality in most situations.
 
 <figure><img src="../.gitbook/assets/Pilot Pro_Antenna Position_001.JPG" alt="" width="375"><figcaption></figcaption></figure>
 
-#### **Herelink GCS (Legacy):**&#x20;
+#### **Herelink GCS (Legacy):**
 
-Herelink GCS has two types of antennas.&#x20;
+Herelink GCS has two types of antennas.
 
 * Patch antenna (with a circular disk on top) is a directional antenna and should be pointed toward the aircraft
 * Other antenna is omni-directional and it should be positioned pointing towards the ground or sky
@@ -90,9 +84,7 @@ significantly.
 
 ### High Power Radio Interference
 
-Avoid using high-power, low-frequency radio transmitters (such as the RFD 900) mounted to Astro, as it can disrupt the normal function of the aircraft. For more information,  see this [service bulletin](https://freeflysystems.com/knowledge-base/astro-sb002-high-power-radio-astro-interference).&#x20;
-
-
+Avoid using high-power, low-frequency radio transmitters (such as the RFD 900) mounted to Astro, as it can disrupt the normal function of the aircraft. For more information, see this [service bulletin](https://freeflysystems.com/knowledge-base/astro-sb002-high-power-radio-astro-interference).
 
 ***
 
@@ -106,11 +98,11 @@ Astro can operate between -20 and 50 C. Position mode and survey flying are norm
 
 Yellow region: Hovering and aggressive flights may give overtemp warnings. Follow the warning instructions.
 
-Blue region: If batteries become too cold, state of charge will decline quickly and aircraft will enter Return or Land mode. Keep batteries warm, above 10 °C at takeoff, then self-heating will keep them warm.&#x20;
+Blue region: If batteries become too cold, state of charge will decline quickly and aircraft will enter Return or Land mode. Keep batteries warm, above 10 °C at takeoff, then self-heating will keep them warm.
 
 {% tabs %}
 {% tab title="Tips for operating in hot environments" %}
-At high temperatures, the limiting factors are motor and battery temperatures. AMC will display a warning if the motors or batteries become too hot. Heed the warnings! Astro operates normally in forward flight up to 15 m/s with a full payload of 1500 grams.&#x20;
+At high temperatures, the limiting factors are motor and battery temperatures. AMC will display a warning if the motors or batteries become too hot. Heed the warnings! Astro operates normally in forward flight up to 15 m/s with a full payload of 1500 grams.
 
 Cooling air is your friend. The motors get much more cooling air in forward flight than in a hover. Overheat errors may occur when hovering because there is less airflow, or when flying aggressively because heating increases with current.
 
@@ -133,10 +125,10 @@ In rare cases, propellers can experience icing. This occurs when ice begins to f
 {% endtabs %}
 
 {% hint style="warning" %}
-Keep the legacy Herelink controller out of direct sunlight. It can operate at up to 50°C ambient _if it's plugged in for charging and in the shade._&#x20;
+Keep the legacy Herelink controller out of direct sunlight. It can operate at up to 50°C ambient _if it's plugged in for charging and in the shade._
 
 \
-The legacy Herelink controller will shut down if the internal temperature increases over 55C, and it does not give a warning. Direct sunlight can increase the temperature of the Herelink beyond this limit very quickly.&#x20;
+The legacy Herelink controller will shut down if the internal temperature increases over 55C, and it does not give a warning. Direct sunlight can increase the temperature of the Herelink beyond this limit very quickly.
 
 \
 For the best performance in hot or cold weather, we recommend charging the Herelink during use. Under very hot or cold weather Herelink's battery performance can drop quickly and can cause it to shutdown.
@@ -164,15 +156,11 @@ Dust carries a risk of mechanical malfunction because it can enter the motors an
 
 Both of these conditions carry an increased risk of malfunction and danger. It is difficult to judge the exact amount of precipitation, and the amount can vary without warning during the course of a flight. Therefore, we recommend avoiding situations that endanger people.
 
-
-
 ***
 
 ## Voltage Mismatch
 
-If the two batteries powering Astro have a voltage difference of more than 2.0V, a voltage mismatch error will occur. 2V is roughly a 25% difference in the batteries' states of charge.&#x20;
-
-
+If the two batteries powering Astro have a voltage difference of more than 2.0V, a voltage mismatch error will occur. 2V is roughly a 25% difference in the batteries' states of charge.
 
 ***
 
@@ -180,10 +168,10 @@ If the two batteries powering Astro have a voltage difference of more than 2.0V,
 
 In a situation where there is a magnetic interference, you are presented with a few options:
 
-* Move away from any potential sources of magnetic interference, like metal. In most cases, moving the Astro a few feet away will allow it to get a better magnetic reading to figure out the heading, and position mode will become available for takeoff.&#x20;
+* Move away from any potential sources of magnetic interference, like metal. In most cases, moving the Astro a few feet away will allow it to get a better magnetic reading to figure out the heading, and position mode will become available for takeoff.
 * Recalibrating sensors, away from magnetic interference.
 * Take off in altitude mode. Shortly after flying in altitude mode, GPS heading will be locked and you can then switch to position mode.
 
 {% hint style="warning" %}
-Be aware that flying in Altitude Mode does introduce additional risk. If the aircraft loses connection with the controller, it will not hold its horizontal position which may result in a crash if control is not re-established quickly. &#x20;
+Be aware that flying in Altitude Mode does introduce additional risk. If the aircraft loses connection with the controller, it will not hold its horizontal position which may result in a crash if control is not re-established quickly.
 {% endhint %}

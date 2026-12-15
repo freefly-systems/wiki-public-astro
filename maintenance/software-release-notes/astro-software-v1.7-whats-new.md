@@ -14,9 +14,9 @@ hidden: true
 
 <figure><img src="../../.gitbook/assets/240820_225005_807.jpg" alt="" width="320"><figcaption></figcaption></figure>
 
-* More info can be found [here](https://freefly.gitbook.io/astro-public/other-user-manuals/payloads/lr1-payload/lr1-lenses-and-expansion/expansion-modules/lr1-thermal-module), feature highlights include:
+* More info can be found [here](https://app.gitbook.com/s/WXREyAKYAeQJ4gfg2SPg/payloads/lr1-payload/expansion-modules/lr1-thermal-module), feature highlights include:
   * Spot temperature readout
-    * Mix/max temperatures of region
+    * Min/max temperatures of region
     * Adjustable region size
     * Selectable Fahrenheit, Celsius, Kelvin
   * Media capture - Jpeg, Radiometric Tiff, both, video

@@ -20,13 +20,13 @@ You can determine if Astro needs an update by following steps 2-4 below. The cur
 1. Update the Pilot Pro App to v2.7 or later.
 2. Connect Pilot Pro to your Astro.
 3. Tap the **Fix Me** button in Pilot Pro, which will apply the _FW Updater Fix_. This is found in:\
-   &#x20;`App Menu > Vehicle Status Page`&#x20;
+   `App Menu > Vehicle Status Page`
 4. If you have a Blue/NDAA Astro, you will need to disable Admin Protection on the 10.41.1.1/settings page before the _FW Updater Fix_ can apply. Admin Protection can be re-enabled after the Astro firmware update is successful
 5. Retry the Astro firmware update once the _FW Updater Fix_ has been applied.
 {% endhint %}
 
 {% hint style="warning" %}
-After updating the aircraft, make sure that all apps in the Freefly Updater on your controller are [up-to-date](https://freefly.gitbook.io/astro-public/maintenance/standard-maintenance-procedures/herelink-controller-maintenance/updating-herelink-software#managing-app-updates-with-freefly-updater).&#x20;
+After updating the aircraft, make sure that all apps in the Freefly Updater on your controller are [up-to-date](https://freefly.gitbook.io/astro-public/maintenance/standard-maintenance-procedures/herelink-controller-maintenance/updating-herelink-software#managing-app-updates-with-freefly-updater).
 
 If Freefly Updater is not installed, follow these [instructions](https://freefly.gitbook.io/astro-public/maintenance/standard-maintenance-procedures/herelink-controller-maintenance/switching-to-freefly-updater).
 {% endhint %}
@@ -49,11 +49,9 @@ If Freefly Updater is not installed, follow these [instructions](https://freefly
 
 ## Updating Herelink Firmware
 
-As of Astro Version 1.4.6, Herelink is maintained through the Freefly Updater. Instructions on how to install the Freefly Updater can be found [here](https://freefly.gitbook.io/astro-public/maintenance/standard-maintenance-procedures/herelink-controller-maintenance/switching-to-freefly-updater#intro).&#x20;
+As of Astro Version 1.4.6, Herelink is maintained through the Freefly Updater. Instructions on how to install the Freefly Updater can be found [here](https://freefly.gitbook.io/astro-public/maintenance/standard-maintenance-procedures/herelink-controller-maintenance/switching-to-freefly-updater#intro).
 
-Once the Freefly Updater has been installed, it can be used to [update AMC and other apps](https://freefly.gitbook.io/astro-public/maintenance/standard-maintenance-procedures/herelink-controller-maintenance/updating-herelink-software).&#x20;
-
-
+Once the Freefly Updater has been installed, it can be used to [update AMC and other apps](https://freefly.gitbook.io/astro-public/maintenance/standard-maintenance-procedures/herelink-controller-maintenance/updating-herelink-software).
 
 ***
 
@@ -65,7 +63,7 @@ Once the Freefly Updater has been installed, it can be used to [update AMC and o
 {% endtab %}
 
 {% tab title="Text" %}
-* Open AMC and [activate Advanced mode](https://freefly.gitbook.io/astro-public/astro/pilots-operating-handbook/software/auterion-mission-control/amc-vehicle-setup/advanced-vehicle-setup#activating-advanced-mode)
+* Open AMC and [activate Advanced mode](https://app.gitbook.com/s/WXREyAKYAeQJ4gfg2SPg/software/auterion-mission-control/amc-vehicle-setup/advanced-vehicle-setup#activating-advanced-mode)
 * Connect AMC to Astro
 * Select: Vehicle setup > Parameters > Tools > Reset to vehicle's configuration defaults.
 * Reboot Vehicle

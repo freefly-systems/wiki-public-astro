@@ -12,7 +12,7 @@ hidden: true
 
 This advanced feature significantly enhances drone navigation in environments where compass reliability is a concern. Originally developed and launched by Freefly Systems in 2015, the algorithm leverages a single GPS to accurately determine aircraft heading.
 
-The new compassless flight mode developed by Auterion and introduced in APX4 further increases the experience by achieving faster convergency times and alows users to directly take off in position mode. Updating to the new Astro Software 1.2 will enable you to experience increased confidence and precision during flight operations, even in challenging conditions.
+The new compassless flight mode developed by Auterion and introduced in APX4 further increases the experience by achieving faster convergency times and allows users to directly take off in position mode. Updating to the new Astro Software 1.2 will enable you to experience increased confidence and precision during flight operations, even in challenging conditions.
 
 #### How to use?
 
@@ -60,7 +60,7 @@ Astro Software v1.2 introduces significant updates to mission planning, streamli
 
 1. A redesigned user interface for AMC Mission Planning offers a more intuitive experience, guiding pilots through mission setup with the Start, Mission, and End tabs. The updated Plan View path predictor more closely simulates vehicle flight behavior, allowing for more precise mission planning.
 2. Photo spacing has been optimized, resulting in notably more consistent image capture during missions. This consistency ensures accurate mapping, particularly in situations where altitude is low, or when edges need to be mapped accurately.
-3. [**Import and export missions, as well as KML files, directly on Herelink.**](https://freefly.gitbook.io/astro-public/astro/pilots-operating-handbook/software/auterion-mission-control/amc-plan/transfer-kml-plan-files-to-amc) This feature allows for efficient mission preparation and sharing across devices, enabling pilots to create missions on a computer, then import them to Herelink simultaneously. KML import and export also allows for mission shape definition creation in other software and waypoint export outside AMC.
+3. [**Import and export missions, as well as KML files, directly on Herelink.**](https://app.gitbook.com/s/WXREyAKYAeQJ4gfg2SPg/software/auterion-mission-control/amc-plan/transfer-mission-files) This feature allows for efficient mission preparation and sharing across devices, enabling pilots to create missions on a computer, then import them to Herelink simultaneously. KML import and export also allows for mission shape definition creation in other software and waypoint export outside AMC.
 4. EXIF data now includes gimbal orientation for improved accuracy.
 5. Added support for 50mm lenses in the Missions screen.
 

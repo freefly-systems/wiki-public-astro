@@ -8,7 +8,7 @@
 
 Configured as ethernet adapter.
 
-Functionality:&#x20;
+Functionality:
 
 * connection to payload
 * mass storage (e.g. flash drive)
@@ -20,7 +20,7 @@ It is not possible to power Astro via this port. For example, to update firmware
 
 ### Payload
 
-Connector type: JST-ZPD 26-pin&#x20;
+Connector type: JST-ZPD 26-pin
 
 <figure><img src="../../../.gitbook/assets/Screenshot 2023-10-26 170726.png" alt=""><figcaption></figcaption></figure>
 
@@ -28,7 +28,7 @@ This connector can be accessed directly or to pass connections to the [Smart Dov
 
 The mating connector to build a payload cable is [ZPDR-26V-S](https://www.digikey.com/en/products/detail/jst-sales-america-inc/ZPDR-26V-S/2472569).
 
-### TELEM3&#x20;
+### TELEM3
 
 Connector: JST GH 6-pin
 
@@ -52,7 +52,7 @@ PWM outputs are active when the aircraft is powered on.
 
 {% tabs %}
 {% tab title="2.0.19 and up" %}
-The PWM outputs on the Astro are controlled with the PWM\_AUX\_FUNC parameter where FUNC1-4 are the 4 pwm outputs. To assign a PWM output to a mapping, just find the number of the PWM output, and the associated PWM\_AUX\_FUNC and assign it to the desired mapping. ie, ie, if you use RC AUX 1, it should use Dial 2 to control the PWM output.&#x20;
+The PWM outputs on the Astro are controlled with the PWM\_AUX\_FUNC parameter where FUNC1-4 are the 4 pwm outputs. To assign a PWM output to a mapping, just find the number of the PWM output, and the associated PWM\_AUX\_FUNC and assign it to the desired mapping. ie, ie, if you use RC AUX 1, it should use Dial 2 to control the PWM output.
 {% endtab %}
 
 {% tab title="1.9.2 and earlier" %}
@@ -60,7 +60,7 @@ The PWM outputs on the Astro are controlled with the PWM\_AUX\_FUNC parameter wh
 PWM outputs were not enabled on aircraft with the Doodle Radio until 2.0.19
 {% endhint %}
 
-In AMC, select the output pins by navigating to Menu > Vehicle Setup > Parameters. Possible outputs are:&#x20;
+In AMC, select the output pins by navigating to Menu > Vehicle Setup > Parameters. Possible outputs are:
 
 | IO board label | Parameter name |
 | -------------- | -------------- |
@@ -71,10 +71,10 @@ In AMC, select the output pins by navigating to Menu > Vehicle Setup > Parameter
 
 For each output, select an input source channel (i.e. [Herelink hardware button](../components/pilot-handsets/#hardware-controls) you will push to trigger a change in PWM).
 
-| Herelink  | Channel |
-| --------- | ------- |
-| Wheel     | 5       |
-| Button D  | 10      |
+| Herelink | Channel |
+| -------- | ------- |
+| Wheel    | 5       |
+| Button D | 10      |
 {% endtab %}
 {% endtabs %}
 
@@ -82,7 +82,7 @@ PWM output values (e.g. 1100 us) are controlled by these parameters (read more i
 
 | Parameter       | Function                                                                                                                                                    |
 | --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| PWM\_AUX\_DIS1  | PWM output when autopilot is not armed. When set to -1 the value for PWM\_AUX\_DISARMED will be used. a similar parameter is availabel for each channel     |
+| PWM\_AUX\_DIS1  | PWM output when autopilot is not armed. When set to -1 the value for PWM\_AUX\_DISARMED will be used. a similar parameter is available for each channel     |
 | PWM\_AUX\_MIN1  | Minimum PWM pulse for this output. When set to -1 the value for PWM\_AUX\_MIN will be used.                                                                 |
 | PWM\_AUX\_MAX1  | Maximum PWM pulse for this output. When set to -1 the value for PWM\_AUX\_MAX will be used.                                                                 |
 | PWM\_AUX\_REV1  | Invert direction.                                                                                                                                           |
@@ -108,7 +108,7 @@ Connector: JST GH 6-pin
 
 ![](../../../.gitbook/assets/ethernet.png)
 
-### **Bind Button**&#x20;
+### **Bind Button**
 
 The Bind Button is used in the binding/pairing process for Astros equipped with a Doodle Labs radio. See [Doodle Binding / Pairing Guide](https://docs.freeflysystems.com/ecosystem/controller/pilot-pro/operating-handbook/radio-modules/doodle-labs-radio-module/doodle-binding-pairing) for more information.
 
@@ -127,9 +127,6 @@ The XT-30 connector provides direct access to the raw battery output. Please not
 * If you have a gimbal attached, which typically draws about 1 A, you’ll need to limit the remaining load on the XT-30 to 3.5 - 4 A.
 * The circuit responds within a few milliseconds, so any large inrush currents may activate the overcurrent protection.
 
-
-
 {% hint style="info" %}
 In order for the XT30 to behave as expected, the Herelink needs to be powered on and in communication with Astro.
 {% endhint %}
-
