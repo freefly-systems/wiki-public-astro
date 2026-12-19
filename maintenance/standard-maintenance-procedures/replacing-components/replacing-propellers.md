@@ -70,7 +70,7 @@ Use the diagram below to confirm the correct placement for each arm—the arrow 
    2. Legacy F45 motors with 2270 prop: M3 x 8
    3. Legacy F45 motors with 2170 prop: M3 x 10
 
-### Checking Prop Tension
+### Checking Blade Tension
 
 The propellers have screws attaching the blades to the hub of the prop that will have different tensions depending on the propeller model
 
